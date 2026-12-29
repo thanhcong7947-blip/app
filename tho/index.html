@@ -23,7 +23,7 @@ iframe{position:fixed;inset:0;width:100%;height:100%;border:0}
 <div id="cho"><img src="../logo-180.png" alt="Logo"><b>ĐTDĐ Tuyến Ngọc</b><span id="chu">Đang mở...</span></div>
 <script>
 // Đổi web thì chỉ sửa đúng dòng này
-const LINK = 'https://script.google.com/macros/s/AKfycbxpWVLhY5gWZTzRtYd3cxp8bSZdAcllY_EWz3luEJle9sLr7QiSDU2DgPVP-jB3k5-4-A/exec?trang=kythuat';
+const LINK = 'https://script.google.com/macros/s/AKfycbxSOMd-p3RU370IO9v2DNfX0PCLTGjTB_YM0X5toWk33I_AHHuw_384zb9gZngXl0CP9g/exec?trang=kythuat';
 const cho = document.getElementById('cho'), web = document.getElementById('web');
 const cham = setTimeout(() => { document.getElementById('chu').innerHTML = 'Mạng đang chậm. <a href="' + LINK + '">Mở thẳng link cũ</a>'; }, 20000);
 web.onload = () => { clearTimeout(cham); setTimeout(() => { cho.style.display = 'none'; }, 2500); }; // chờ thêm chút cho web hiện ra
